@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.2.1](https://github.com/ceski23/opencode-tickets/compare/v1.2.0...v1.2.1) (2026-12-23)
+
+### Bug Fixes
+
+* **tui:** give ticket dialog an explicit height ([c2a48c0](https://github.com/ceski23/opencode-tickets/commit/c2a48c0878817fa1cfcd92b041607a5545d5d7b8))
+
 ## [1.2.0](https://github.com/ceski23/opencode-tickets/compare/v1.1.0...v1.2.0) (2026-11-28)
 
 ### Features
