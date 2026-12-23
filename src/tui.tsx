@@ -167,9 +167,8 @@ export function TicketsDialog(props: { context: Context }) {
 		<box
 			flexDirection="column"
 			width="100%"
-			maxHeight={dialogMaxHeight()}
+			height={dialogMaxHeight()}
 			flexShrink={0}
-			alignSelf="stretch"
 			marginTop={-1}
 			backgroundColor={theme.background.base}
 		>
